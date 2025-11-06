@@ -19,3 +19,5 @@ security:
     secret: 0412c946-a382-4be6-9245-ebde9ef911dd
     expiration: 900
 
+client:
+  url: https://cors.io/?http://www.mocky.io/v2/yourlink

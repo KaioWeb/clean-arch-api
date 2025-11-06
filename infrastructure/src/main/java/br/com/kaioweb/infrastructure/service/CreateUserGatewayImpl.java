@@ -10,6 +10,8 @@ import br.com.kaioweb.infrastructure.repository.TransactionPinEntityRepository;
 import br.com.kaioweb.infrastructure.repository.UserEntityRepository;
 import br.com.kaioweb.infrastructure.repository.WalletEntityRepository;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
 import static br.com.kaioweb.infrastructure.utils.Utilities.log;
 
 @Service
@@ -33,6 +35,7 @@ public class CreateUserGatewayImpl implements CreateUserGateway {
     }
 
     @Override
+    @Transactional
     public Boolean create(User user, Wallet wallet) {
         try {
             log.info("Inicio da criação do usuário::CreateUserGatewayImpl");
